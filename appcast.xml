@@ -3,6 +3,15 @@
   <channel>
     <title>Sill</title>
     <item>
+      <title>Sill 0.3.13</title>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 03 Dec 2026 18:47:21 GMT</pubDate>
+      <description><![CDATA[<ul><li>Split View: the side you're not using no longer turns white</li><li>Right-click a link to open it in Split View or in a private window. Searching for selected text uses your search engine, and Open in Reading Mode opens Sill's Reader</li><li>Clicking a site's notification brings you to its tab</li><li>Turning off a site's notifications in Settings now stops them for good</li><li>Sill's engine moves to Chromium 157.0.8103.78, with the latest security fixes</li></ul>]]></description>
+      <enclosure url="https://github.com/gazishahi/sill-releases/releases/download/v0.3.13/Sill-0.3.13.dmg" sparkle:edSignature="5yDFWWGy5ccCfR+r1QagOHcg8l9yAzb9QJ9nAYnef8yeCpXKysmEo5eNY/HaBcYpl2kpJVnVplWctG960aggBg==" length="171453610" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sill 0.3.12</title>
       <sparkle:version>58</sparkle:version>
       <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
