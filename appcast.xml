@@ -3,6 +3,15 @@
   <channel>
     <title>Sill</title>
     <item>
+      <title>Sill 0.3.14</title>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 03 Dec 2026 21:43:48 GMT</pubDate>
+      <description><![CDATA[<ul><li>Fixes pages not loading after the 0.3.13 update ("This page stopped working")</li><li>Sill's engine moves to Chromium 157.0.8103.78, with the latest security fixes</li></ul>]]></description>
+      <enclosure url="https://github.com/gazishahi/sill-releases/releases/download/v0.3.14/Sill-0.3.14.dmg" sparkle:edSignature="ulz8Y+x9mRz4XZ7CvcAHesa+a5DHqNKDz1jIupywcp4XG7WQgDqyGMluM7RXDYMqpzfViyLQ4TsgK8YjCLJ9BA==" length="171452204" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sill 0.3.13</title>
       <sparkle:version>61</sparkle:version>
       <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
