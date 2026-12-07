@@ -3,6 +3,15 @@
   <channel>
     <title>Sill</title>
     <item>
+      <title>Sill 0.3.16</title>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>0.3.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 07 Dec 2026 17:51:55 GMT</pubDate>
+      <description><![CDATA[<ul><li>A calmer bar: folders are now named pills beside the space, with their icons. Click one to go there; click the one you're in, or ⋯, for a panel of its tabs</li><li>Pinned tabs sit at the start of the address field and step aside while you type</li><li>The space chip shows its icon; the space's name appears above the bar on hover and when you switch</li><li>Dragging a tab out to make a Split View works again</li><li>The icon and colour pickers in the Overview show their images again on macOS 27</li><li>Folder Stacks from 0.3.15 are gone</li></ul>]]></description>
+      <enclosure url="https://github.com/gazishahi/sill-releases/releases/download/v0.3.16/Sill-0.3.16.dmg" sparkle:edSignature="6KJt+e1RYHWu3Hw0eoTGsq7lyvQl0nZahre22t0M+vVO9x0yBCf4NbBYGc2P1StfwYTfQllf4V0IdPpSWlzrAQ==" length="171461740" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sill 0.3.15</title>
       <sparkle:version>65</sparkle:version>
       <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
