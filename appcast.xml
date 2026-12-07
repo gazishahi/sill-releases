@@ -3,6 +3,15 @@
   <channel>
     <title>Sill</title>
     <item>
+      <title>Sill 0.3.15</title>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 07 Dec 2026 01:54:04 GMT</pubDate>
+      <description><![CDATA[<ul><li>Folder Stacks: every folder in a space now sits in the tab strip. The folder you're in shows its tabs beside Today; the others are stacks you can click for their tabs</li><li>Swiping moves from a folder's tabs straight into Today's</li><li>View ▸ Folder Stacks turns it off and brings back the one-folder strip</li></ul>]]></description>
+      <enclosure url="https://github.com/gazishahi/sill-releases/releases/download/v0.3.15/Sill-0.3.15.dmg" sparkle:edSignature="wOTTiI14/YAIZqkgb1uaKdkZZdWb7qTAS6l4clRwQpVuI5lMY3tLRMy4hqo56OSGSPjHF+m7MzFCYmwuS+9CAw==" length="171469899" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Sill 0.3.14</title>
       <sparkle:version>63</sparkle:version>
       <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
